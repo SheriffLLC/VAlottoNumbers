@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T12:23:22.111834",
+  "generated_at": "2026-12-09T17:09:11.672708",
   "analysis_window": 180,
   "analyzer_version": "5.0",
   "games": {
     "pick3": {
       "game": "Pick 3",
-      "draws_count": 23795,
+      "draws_count": 23803,
       "date_range": {
         "first": "1989-05-22",
-        "last": "2026-12-04"
+        "last": "2026-12-08"
       },
-      "hottest_number": 6,
-      "coldest_number": 8,
+      "hottest_number": 5,
+      "coldest_number": 9,
       "most_common_pair": [
         0,
         0
@@ -21,16 +21,16 @@
           "rank": 1,
           "numbers": [
             5,
-            7,
-            9
+            1,
+            7
           ],
           "score": 1.0,
-          "analytic_score": 0.7582,
-          "mc_survival_pct": 163.33,
-          "mc_survival_s2_pct": 269.0,
+          "analytic_score": 0.626,
+          "mc_survival_pct": 143.0,
+          "mc_survival_s2_pct": 235.67,
           "structural_fit": 1.0,
           "co_occurrence": 1.0,
-          "label": "Recent hot streak + high frequency + trending up",
+          "label": "Recent hot streak + trending up",
           "bonus_numbers": [
             6
           ],
@@ -40,13 +40,13 @@
           "rank": 2,
           "numbers": [
             5,
-            6,
-            7
+            0,
+            8
           ],
           "score": 1.0,
-          "analytic_score": 0.6594,
-          "mc_survival_pct": 148.33,
-          "mc_survival_s2_pct": 250.33,
+          "analytic_score": 0.6013,
+          "mc_survival_pct": 142.0,
+          "mc_survival_s2_pct": 227.0,
           "structural_fit": 1.0,
           "co_occurrence": 1.0,
           "label": "Recent hot streak + high frequency + trending up",
@@ -58,59 +58,59 @@
         {
           "rank": 3,
           "numbers": [
-            6,
-            6,
-            9
+            5,
+            4,
+            2
           ],
           "score": 1.0,
-          "analytic_score": 0.6546,
-          "mc_survival_pct": 140.0,
-          "mc_survival_s2_pct": 230.33,
+          "analytic_score": 0.585,
+          "mc_survival_pct": 139.67,
+          "mc_survival_s2_pct": 223.67,
           "structural_fit": 1.0,
           "co_occurrence": 1.0,
           "label": "Recent hot streak + high frequency + trending up",
           "bonus_numbers": [
-            5
+            2
           ],
           "bonus_label": "Fireball"
         }
       ],
       "heatmap": {
         "Position 1": {
-          "0": 11,
-          "1": 19,
+          "0": 10,
+          "1": 18,
           "2": 22,
-          "3": 11,
-          "4": 22,
-          "5": 26,
+          "3": 12,
+          "4": 21,
+          "5": 24,
           "6": 24,
-          "7": 13,
-          "8": 14,
+          "7": 16,
+          "8": 15,
           "9": 18
         },
         "Position 2": {
-          "0": 22,
-          "1": 15,
-          "2": 18,
-          "3": 17,
-          "4": 15,
-          "5": 18,
-          "6": 25,
-          "7": 24,
-          "8": 11,
-          "9": 15
+          "0": 25,
+          "1": 13,
+          "2": 19,
+          "3": 16,
+          "4": 16,
+          "5": 17,
+          "6": 23,
+          "7": 25,
+          "8": 12,
+          "9": 14
         },
         "Position 3": {
           "0": 12,
-          "1": 22,
-          "2": 27,
-          "3": 18,
-          "4": 11,
+          "1": 21,
+          "2": 28,
+          "3": 17,
+          "4": 10,
           "5": 10,
           "6": 18,
           "7": 22,
-          "8": 17,
-          "9": 23
+          "8": 18,
+          "9": 24
         }
       },
       "bonus": {
@@ -119,73 +119,124 @@
           0,
           9
         ],
-        "draws_count": 4084,
+        "draws_count": 4092,
         "top": [
           {
             "number": 6,
-            "score": 0.7966
+            "score": 0.7669
           },
           {
             "number": 7,
-            "score": 0.6859
+            "score": 0.6545
           },
           {
-            "number": 5,
-            "score": 0.4057
+            "number": 2,
+            "score": 0.4546
           }
         ],
         "hottest": 6,
         "heatmap": {
-          "0": 12,
-          "1": 17,
+          "0": 14,
+          "1": 15,
           "2": 21,
-          "3": 19,
+          "3": 20,
           "4": 14,
           "5": 16,
-          "6": 26,
-          "7": 21,
-          "8": 19,
+          "6": 25,
+          "7": 22,
+          "8": 18,
           "9": 15
         }
       },
       "temporal_analysis": {
-        "target_date": "2026-12-05",
+        "target_date": "2026-12-09",
         "season": "Winter",
         "month": "December",
         "seasonal_top": [
           {
             "number": 8,
-            "score": 0.6834
+            "score": 0.723
           },
           {
             "number": 7,
-            "score": 0.653
+            "score": 0.6804
           },
           {
             "number": 2,
-            "score": 0.6376
+            "score": 0.6655
           },
           {
             "number": 3,
-            "score": 0.6256
-          },
-          {
-            "number": 1,
-            "score": 0.5169
+            "score": 0.6235
           },
           {
             "number": 0,
-            "score": 0.5086
+            "score": 0.5245
+          },
+          {
+            "number": 1,
+            "score": 0.5233
           }
         ]
       },
       "last_5_backtest": [
         {
-          "date": "2026-12-04",
+          "date": "2026-12-08",
           "actual_numbers": [
-            6,
-            1,
-            0
+            2,
+            7,
+            8
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                5,
+                1,
+                7
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                5,
+                7,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency",
+              "matches": [
+                7
+              ],
+              "match_count": 1
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                6,
+                7,
+                7
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency",
+              "matches": [
+                7
+              ],
+              "match_count": 1
+            }
+          ],
+          "best_match_count": 1
+        },
+        {
+          "date": "2026-12-08",
+          "actual_numbers": [
+            7,
+            0,
+            9
           ],
           "predicted_top_3": [
             {
@@ -193,7 +244,7 @@
               "numbers": [
                 5,
                 7,
-                9
+                7
               ],
               "score": 1.0,
               "label": "Recent hot streak + high frequency + trending up",
@@ -204,82 +255,131 @@
               "rank": 2,
               "numbers": [
                 5,
-                6,
-                2
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                5,
-                0,
-                7
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [],
-              "match_count": 0
-            }
-          ],
-          "best_match_count": 0
-        },
-        {
-          "date": "2026-12-04",
-          "actual_numbers": [
-            9,
-            5,
-            0
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                5,
-                7,
+                1,
                 9
               ],
               "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                5,
-                6,
-                7
+              "label": "Recent hot streak + trending up",
+              "matches": [
+                9
               ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [],
-              "match_count": 0
+              "match_count": 1
             },
             {
               "rank": 3,
               "numbers": [
                 5,
-                0,
+                5,
                 2
               ],
               "score": 1.0,
-              "label": "Recent hot streak + high frequency",
+              "label": "Recent hot streak + high frequency + trending up",
               "matches": [],
               "match_count": 0
             }
           ],
-          "best_match_count": 0
+          "best_match_count": 1
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-07",
           "actual_numbers": [
             8,
-            9,
-            9
+            2,
+            8
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                5,
+                1,
+                7
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                5,
+                7,
+                1
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                5,
+                5,
+                6
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            }
+          ],
+          "best_match_count": 0
+        },
+        {
+          "date": "2026-12-07",
+          "actual_numbers": [
+            4,
+            0,
+            1
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                5,
+                7,
+                7
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                5,
+                1,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                6,
+                7,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency",
+              "matches": [],
+              "match_count": 0
+            }
+          ],
+          "best_match_count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "actual_numbers": [
+            7,
+            8,
+            2
           ],
           "predicted_top_3": [
             {
@@ -291,16 +391,14 @@
               ],
               "score": 1.0,
               "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                9
-              ],
-              "match_count": 1
+              "matches": [],
+              "match_count": 0
             },
             {
               "rank": 2,
               "numbers": [
                 5,
-                6,
+                1,
                 7
               ],
               "score": 1.0,
@@ -312,139 +410,34 @@
               "rank": 3,
               "numbers": [
                 5,
-                0,
-                2
+                5,
+                6
               ],
               "score": 1.0,
-              "label": "Recent hot streak + high frequency",
+              "label": "Recent hot streak + high frequency + trending up",
               "matches": [],
               "match_count": 0
             }
           ],
-          "best_match_count": 1
-        },
-        {
-          "date": "2026-12-03",
-          "actual_numbers": [
-            5,
-            5,
-            7
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                5,
-                7,
-                9
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                5
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                5,
-                6,
-                6
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                5
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                6,
-                7,
-                6
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [],
-              "match_count": 0
-            }
-          ],
-          "best_match_count": 1
-        },
-        {
-          "date": "2026-12-02",
-          "actual_numbers": [
-            5,
-            4,
-            9
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                5,
-                7,
-                6
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                5
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                6,
-                7,
-                9
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [
-                9
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                5,
-                6,
-                9
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                5,
-                9
-              ],
-              "match_count": 2
-            }
-          ],
-          "best_match_count": 2
+          "best_match_count": 0
         }
       ],
       "methodology": {
         "factor_weights": {
-          "freq": 0.1918,
-          "recency": 0.2564,
-          "gap": 0.1752,
-          "momentum": 0.149,
-          "temporal": 0.1482,
-          "markov": 0.0793
+          "freq": 0.0022,
+          "recency": 0.2561,
+          "gap": 0.2233,
+          "momentum": 0.2593,
+          "temporal": 0.2218,
+          "markov": 0.0373
         },
         "weight_optimization": {
           "weights_source": "optimized",
           "eval_draws": 80,
           "trials": 707,
-          "default_score": 0.5867,
-          "optimized_score": 0.5979,
-          "improvement": 0.0112
+          "default_score": 0.5921,
+          "optimized_score": 0.6042,
+          "improvement": 0.0121
         },
         "per_number_weight": 0.55,
         "structure_weight": 0.25,
@@ -457,12 +450,12 @@
     },
     "pick4": {
       "game": "Pick 4",
-      "draws_count": 23057,
+      "draws_count": 23065,
       "date_range": {
         "first": "1991-09-30",
-        "last": "2026-12-04"
+        "last": "2026-12-08"
       },
-      "hottest_number": 6,
+      "hottest_number": 9,
       "coldest_number": 2,
       "most_common_pair": [
         0,
@@ -472,15 +465,15 @@
         {
           "rank": 1,
           "numbers": [
-            4,
-            5,
-            6,
+            3,
+            9,
+            9,
             9
           ],
           "score": 1.0,
-          "analytic_score": 0.8993,
-          "mc_survival_pct": 191.88,
-          "mc_survival_s2_pct": 265.62,
+          "analytic_score": 0.8857,
+          "mc_survival_pct": 183.4,
+          "mc_survival_s2_pct": 257.12,
           "structural_fit": 1.0,
           "co_occurrence": 1.0,
           "label": "Recent hot streak + high frequency + trending up",
@@ -493,14 +486,14 @@
           "rank": 2,
           "numbers": [
             3,
-            4,
+            6,
             6,
             9
           ],
           "score": 1.0,
-          "analytic_score": 0.8683,
-          "mc_survival_pct": 188.32,
-          "mc_survival_s2_pct": 253.9,
+          "analytic_score": 0.8706,
+          "mc_survival_pct": 180.65,
+          "mc_survival_s2_pct": 249.35,
           "structural_fit": 1.0,
           "co_occurrence": 1.0,
           "label": "Recent hot streak + high frequency + trending up",
@@ -512,20 +505,20 @@
         {
           "rank": 3,
           "numbers": [
-            3,
-            5,
-            8,
+            4,
+            9,
+            6,
             9
           ],
           "score": 1.0,
-          "analytic_score": 0.8527,
-          "mc_survival_pct": 184.6,
-          "mc_survival_s2_pct": 251.9,
+          "analytic_score": 0.8598,
+          "mc_survival_pct": 177.6,
+          "mc_survival_s2_pct": 250.42,
           "structural_fit": 1.0,
           "co_occurrence": 1.0,
           "label": "Recent hot streak + high frequency + trending up",
           "bonus_numbers": [
-            8
+            2
           ],
           "bonus_label": "Fireball"
         }
@@ -533,51 +526,51 @@
       "heatmap": {
         "Position 1": {
           "0": 23,
-          "1": 25,
-          "2": 16,
+          "1": 24,
+          "2": 15,
           "3": 22,
           "4": 25,
           "5": 12,
-          "6": 16,
+          "6": 18,
           "7": 18,
-          "8": 11,
-          "9": 12
+          "8": 12,
+          "9": 11
         },
         "Position 2": {
           "0": 12,
-          "1": 21,
+          "1": 22,
           "2": 19,
           "3": 18,
-          "4": 17,
-          "5": 22,
+          "4": 16,
+          "5": 21,
           "6": 18,
-          "7": 13,
-          "8": 18,
-          "9": 22
+          "7": 12,
+          "8": 19,
+          "9": 23
         },
         "Position 3": {
           "0": 18,
           "1": 7,
-          "2": 17,
+          "2": 15,
           "3": 20,
           "4": 23,
-          "5": 22,
-          "6": 24,
-          "7": 14,
-          "8": 20,
-          "9": 15
+          "5": 23,
+          "6": 25,
+          "7": 12,
+          "8": 21,
+          "9": 16
         },
         "Position 4": {
-          "0": 14,
-          "1": 23,
-          "2": 15,
+          "0": 13,
+          "1": 24,
+          "2": 16,
           "3": 17,
           "4": 14,
           "5": 19,
-          "6": 14,
-          "7": 17,
-          "8": 26,
-          "9": 21
+          "6": 15,
+          "7": 18,
+          "8": 24,
+          "9": 20
         }
       },
       "bonus": {
@@ -586,81 +579,81 @@
           0,
           9
         ],
-        "draws_count": 4084,
+        "draws_count": 4092,
         "top": [
           {
             "number": 1,
-            "score": 0.768
+            "score": 0.8177
           },
           {
             "number": 5,
-            "score": 0.5982
+            "score": 0.6857
           },
           {
-            "number": 8,
-            "score": 0.5406
+            "number": 2,
+            "score": 0.5378
           }
         ],
         "hottest": 1,
         "heatmap": {
-          "0": 18,
+          "0": 19,
           "1": 24,
-          "2": 19,
+          "2": 20,
           "3": 21,
           "4": 19,
           "5": 22,
           "6": 14,
-          "7": 19,
-          "8": 16,
+          "7": 18,
+          "8": 15,
           "9": 8
         }
       },
       "temporal_analysis": {
-        "target_date": "2026-12-05",
+        "target_date": "2026-12-09",
         "season": "Winter",
         "month": "December",
         "seasonal_top": [
           {
             "number": 1,
-            "score": 0.8562
+            "score": 0.843
           },
           {
             "number": 6,
-            "score": 0.7865
+            "score": 0.7847
           },
           {
             "number": 5,
-            "score": 0.6492
+            "score": 0.6364
           },
           {
             "number": 9,
-            "score": 0.536
+            "score": 0.5561
           },
           {
             "number": 4,
-            "score": 0.5237
+            "score": 0.5065
           },
           {
             "number": 2,
-            "score": 0.3478
+            "score": 0.3398
           }
         ]
       },
       "last_5_backtest": [
         {
-          "date": "2026-12-04",
+          "date": "2026-12-08",
           "actual_numbers": [
-            1,
             8,
-            0,
-            6
+            9,
+            9,
+            2
           ],
           "predicted_top_3": [
             {
               "rank": 1,
               "numbers": [
+                3,
                 4,
-                5,
                 6,
                 9
               ],
@@ -673,8 +666,8 @@
               "rank": 2,
               "numbers": [
                 3,
-                4,
                 6,
+                8,
                 9
               ],
               "score": 1.0,
@@ -685,9 +678,9 @@
             {
               "rank": 3,
               "numbers": [
-                3,
-                5,
-                8,
+                4,
+                6,
+                6,
                 9
               ],
               "score": 1.0,
@@ -699,192 +692,19 @@
           "best_match_count": 0
         },
         {
-          "date": "2026-12-04",
-          "actual_numbers": [
-            3,
-            5,
-            6,
-            9
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                4,
-                4,
-                6,
-                9
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                6,
-                9
-              ],
-              "match_count": 2
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                4,
-                5,
-                8,
-                9
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                5,
-                9
-              ],
-              "match_count": 2
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                1,
-                5,
-                6,
-                9
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                5,
-                6,
-                9
-              ],
-              "match_count": 3
-            }
-          ],
-          "best_match_count": 3
-        },
-        {
-          "date": "2026-12-03",
+          "date": "2026-12-08",
           "actual_numbers": [
             6,
             9,
-            5,
-            9
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                4,
-                4,
-                6,
-                9
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                9
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                4,
-                5,
-                6,
-                1
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                1,
-                5,
-                6,
-                9
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                9
-              ],
-              "match_count": 1
-            }
-          ],
-          "best_match_count": 1
-        },
-        {
-          "date": "2026-12-03",
-          "actual_numbers": [
-            5,
-            7,
-            6,
-            6
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                4,
-                4,
-                6,
-                9
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                6
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                1,
-                5,
-                6,
-                9
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                6
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                1,
-                4,
-                6,
-                1
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                6
-              ],
-              "match_count": 1
-            }
-          ],
-          "best_match_count": 1
-        },
-        {
-          "date": "2026-12-02",
-          "actual_numbers": [
-            7,
-            1,
-            8,
+            9,
             7
           ],
           "predicted_top_3": [
             {
               "rank": 1,
               "numbers": [
-                1,
-                5,
+                3,
+                6,
                 6,
                 9
               ],
@@ -896,7 +716,115 @@
             {
               "rank": 2,
               "numbers": [
+                3,
                 4,
+                8,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                4,
+                4,
+                6,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            }
+          ],
+          "best_match_count": 0
+        },
+        {
+          "date": "2026-12-07",
+          "actual_numbers": [
+            8,
+            1,
+            3,
+            9
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                3,
+                6,
+                6,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [
+                9
+              ],
+              "match_count": 1
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                3,
+                4,
+                8,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + trending up",
+              "matches": [
+                9
+              ],
+              "match_count": 1
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                4,
+                4,
+                6,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [
+                9
+              ],
+              "match_count": 1
+            }
+          ],
+          "best_match_count": 1
+        },
+        {
+          "date": "2026-12-07",
+          "actual_numbers": [
+            9,
+            9,
+            5,
+            1
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                4,
+                6,
+                6,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                3,
                 4,
                 6,
                 9
@@ -909,10 +837,10 @@
             {
               "rank": 3,
               "numbers": [
-                1,
-                4,
+                3,
                 6,
-                1
+                8,
+                9
               ],
               "score": 1.0,
               "label": "Recent hot streak + high frequency + trending up",
@@ -921,24 +849,77 @@
             }
           ],
           "best_match_count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "actual_numbers": [
+            0,
+            9,
+            6,
+            2
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                4,
+                6,
+                8,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                3,
+                4,
+                8,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                4,
+                4,
+                6,
+                9
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [
+                6
+              ],
+              "match_count": 1
+            }
+          ],
+          "best_match_count": 1
         }
       ],
       "methodology": {
         "factor_weights": {
-          "freq": 0.0051,
-          "recency": 0.4281,
-          "gap": 0.0287,
-          "momentum": 0.4453,
-          "temporal": 0.0014,
-          "markov": 0.0914
+          "freq": 0.0,
+          "recency": 0.3969,
+          "gap": 0.0,
+          "momentum": 0.4789,
+          "temporal": 0.0,
+          "markov": 0.1242
         },
         "weight_optimization": {
           "weights_source": "optimized",
           "eval_draws": 80,
           "trials": 707,
-          "default_score": 0.55,
+          "default_score": 0.5437,
           "optimized_score": 0.5825,
-          "improvement": 0.0325
+          "improvement": 0.0388
         },
         "per_number_weight": 0.55,
         "structure_weight": 0.25,
@@ -951,13 +932,13 @@
     },
     "cash5": {
       "game": "Cash 5",
-      "draws_count": 18348,
+      "draws_count": 18352,
       "date_range": {
         "first": "1993-02-05",
-        "last": "2026-12-04"
+        "last": "2026-12-08"
       },
-      "hottest_number": 28,
-      "coldest_number": 11,
+      "hottest_number": 27,
+      "coldest_number": 16,
       "most_common_pair": [
         22,
         45
@@ -966,72 +947,72 @@
         {
           "rank": 1,
           "numbers": [
-            28,
             27,
-            5,
-            12,
-            29
+            28,
+            10,
+            29,
+            30
           ],
           "score": 1.0,
-          "analytic_score": 0.6419,
-          "mc_survival_pct": 290.89,
-          "mc_survival_s2_pct": 319.88,
-          "structural_fit": 0.5161,
-          "co_occurrence": 0.1857,
+          "analytic_score": 0.4946,
+          "mc_survival_pct": 151.72,
+          "mc_survival_s2_pct": 229.96,
+          "structural_fit": 0.6468,
+          "co_occurrence": 0.1429,
           "label": "Overdue numbers"
         },
         {
           "rank": 2,
           "numbers": [
             28,
-            27,
             10,
-            42,
-            2
+            31,
+            23,
+            43
           ],
           "score": 1.0,
-          "analytic_score": 0.5913,
-          "mc_survival_pct": 246.41,
-          "mc_survival_s2_pct": 275.73,
-          "structural_fit": 0.6673,
-          "co_occurrence": 0.1429,
-          "label": "Overdue numbers"
+          "analytic_score": 0.5443,
+          "mc_survival_pct": 139.22,
+          "mc_survival_s2_pct": 212.56,
+          "structural_fit": 0.9404,
+          "co_occurrence": 0.1571,
+          "label": "Balanced score"
         },
         {
           "rank": 3,
           "numbers": [
+            27,
             28,
-            5,
-            10,
-            31,
-            26
+            23,
+            42,
+            6
           ],
           "score": 1.0,
-          "analytic_score": 0.6231,
-          "mc_survival_pct": 234.89,
-          "mc_survival_s2_pct": 263.98,
-          "structural_fit": 0.8309,
-          "co_occurrence": 0.2,
+          "analytic_score": 0.5256,
+          "mc_survival_pct": 139.57,
+          "mc_survival_s2_pct": 212.92,
+          "structural_fit": 0.7812,
+          "co_occurrence": 0.2571,
           "label": "Overdue numbers"
         }
       ],
       "heatmap": {
-        "1": 20,
-        "2": 20,
-        "3": 21,
+        "1": 22,
+        "2": 19,
+        "3": 19,
         "4": 22,
-        "5": 18,
+        "5": 17,
         "6": 22,
-        "7": 21,
+        "7": 20,
         "8": 15,
-        "9": 21,
+        "9": 20,
         "10": 14,
         "11": 24,
-        "12": 19,
-        "13": 17,
-        "14": 19,
+        "12": 20,
+        "13": 16,
+        "14": 18,
         "15": 24,
-        "16": 27,
+        "16": 28,
         "17": 19,
         "18": 12,
         "19": 21,
@@ -1039,23 +1020,23 @@
         "21": 18,
         "22": 23,
         "23": 17,
-        "24": 25,
-        "25": 18,
-        "26": 19,
+        "24": 24,
+        "25": 19,
+        "26": 20,
         "27": 16,
         "28": 14,
-        "29": 19,
+        "29": 18,
         "30": 16,
-        "31": 15,
-        "32": 18,
+        "31": 14,
+        "32": 20,
         "33": 26,
         "34": 25,
         "35": 13,
         "36": 21,
-        "37": 20,
+        "37": 21,
         "38": 23,
-        "39": 23,
-        "40": 18,
+        "39": 24,
+        "40": 19,
         "41": 15,
         "42": 27,
         "43": 23,
@@ -1064,7 +1045,7 @@
       },
       "bonus": null,
       "temporal_analysis": {
-        "target_date": "2026-12-05",
+        "target_date": "2026-12-09",
         "season": "Winter",
         "month": "December",
         "seasonal_top": [
@@ -1074,27 +1055,260 @@
           },
           {
             "number": 35,
-            "score": 0.6851
+            "score": 0.6575
           },
           {
             "number": 33,
-            "score": 0.6012
+            "score": 0.5661
           },
           {
             "number": 12,
-            "score": 0.584
+            "score": 0.5545
+          },
+          {
+            "number": 37,
+            "score": 0.5169
           },
           {
             "number": 36,
-            "score": 0.5199
-          },
-          {
-            "number": 6,
-            "score": 0.5153
+            "score": 0.4775
           }
         ]
       },
       "last_5_backtest": [
+        {
+          "date": "2026-12-08",
+          "actual_numbers": [
+            15,
+            16,
+            17,
+            32,
+            40
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                28,
+                27,
+                10,
+                23,
+                30
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                28,
+                27,
+                31,
+                42,
+                6
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                28,
+                10,
+                29,
+                31,
+                43
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [],
+              "match_count": 0
+            }
+          ],
+          "best_match_count": 0
+        },
+        {
+          "date": "2026-12-07",
+          "actual_numbers": [
+            2,
+            5,
+            24,
+            25,
+            39
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                28,
+                27,
+                5,
+                10,
+                42
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [
+                5
+              ],
+              "match_count": 1
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                28,
+                5,
+                23,
+                2,
+                35
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [
+                2,
+                5
+              ],
+              "match_count": 2
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                27,
+                10,
+                29,
+                2,
+                35
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [
+                2
+              ],
+              "match_count": 1
+            }
+          ],
+          "best_match_count": 2
+        },
+        {
+          "date": "2026-12-06",
+          "actual_numbers": [
+            1,
+            14,
+            20,
+            21,
+            26
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                28,
+                27,
+                5,
+                10,
+                42
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                28,
+                5,
+                23,
+                2,
+                35
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                27,
+                10,
+                29,
+                2,
+                35
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [],
+              "match_count": 0
+            }
+          ],
+          "best_match_count": 0
+        },
+        {
+          "date": "2026-12-05",
+          "actual_numbers": [
+            1,
+            12,
+            32,
+            37,
+            44
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                28,
+                27,
+                12,
+                5,
+                10
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [
+                12
+              ],
+              "match_count": 1
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                27,
+                12,
+                29,
+                2,
+                42
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [
+                12
+              ],
+              "match_count": 1
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                28,
+                5,
+                29,
+                23,
+                32
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [
+                32
+              ],
+              "match_count": 1
+            }
+          ],
+          "best_match_count": 1
+        },
         {
           "date": "2026-12-04",
           "actual_numbers": [
@@ -1110,9 +1324,9 @@
               "numbers": [
                 28,
                 27,
+                12,
                 5,
-                16,
-                12
+                16
               ],
               "score": 1.0,
               "label": "Overdue numbers",
@@ -1125,10 +1339,10 @@
               "rank": 2,
               "numbers": [
                 27,
-                5,
-                29,
+                12,
                 10,
-                42
+                29,
+                23
               ],
               "score": 1.0,
               "label": "Overdue numbers",
@@ -1139,237 +1353,13 @@
               "rank": 3,
               "numbers": [
                 28,
-                16,
-                29,
-                10,
-                2
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [
-                16
-              ],
-              "match_count": 1
-            }
-          ],
-          "best_match_count": 1
-        },
-        {
-          "date": "2026-12-03",
-          "actual_numbers": [
-            18,
-            19,
-            34,
-            39,
-            43
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                28,
-                27,
                 5,
-                16,
-                12
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                27,
-                5,
-                29,
                 10,
+                29,
                 42
               ],
               "score": 1.0,
               "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                28,
-                16,
-                29,
-                10,
-                2
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            }
-          ],
-          "best_match_count": 0
-        },
-        {
-          "date": "2026-12-02",
-          "actual_numbers": [
-            4,
-            8,
-            19,
-            21,
-            24
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                28,
-                27,
-                5,
-                16,
-                12
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                27,
-                5,
-                29,
-                10,
-                42
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                28,
-                16,
-                29,
-                10,
-                2
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            }
-          ],
-          "best_match_count": 0
-        },
-        {
-          "date": "2026-12-01",
-          "actual_numbers": [
-            3,
-            6,
-            19,
-            25,
-            36
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                28,
-                27,
-                5,
-                16,
-                12
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                27,
-                5,
-                29,
-                10,
-                42
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                28,
-                16,
-                29,
-                10,
-                2
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            }
-          ],
-          "best_match_count": 0
-        },
-        {
-          "date": "2026-11-30",
-          "actual_numbers": [
-            1,
-            6,
-            14,
-            15,
-            44
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                28,
-                27,
-                16,
-                5,
-                12
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                28,
-                27,
-                29,
-                10,
-                1
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [
-                1
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                16,
-                5,
-                29,
-                10,
-                42
-              ],
-              "score": 1.0,
-              "label": "High frequency + overdue numbers",
               "matches": [],
               "match_count": 0
             }
@@ -1381,20 +1371,20 @@
         "factor_weights": {
           "freq": 0.0,
           "recency": 0.0,
-          "gap": 0.9323,
+          "gap": 0.4244,
           "pair": 0.0,
-          "momentum": 0.0054,
-          "temporal": 0.0622,
-          "position": 0.0,
+          "momentum": 0.15,
+          "temporal": 0.1502,
+          "position": 0.2754,
           "markov": 0.0
         },
         "weight_optimization": {
           "weights_source": "optimized",
           "eval_draws": 80,
           "trials": 710,
-          "default_score": 2.4983,
-          "optimized_score": 2.705,
-          "improvement": 0.2067
+          "default_score": 2.5097,
+          "optimized_score": 2.6881,
+          "improvement": 0.1783
         },
         "per_number_weight": 0.55,
         "structure_weight": 0.25,
@@ -1413,12 +1403,12 @@
     },
     "millionaire": {
       "game": "Millionaire for Life",
-      "draws_count": 286,
+      "draws_count": 290,
       "date_range": {
         "first": "2026-02-22",
-        "last": "2026-12-04"
+        "last": "2026-12-08"
       },
-      "hottest_number": 11,
+      "hottest_number": 37,
       "coldest_number": 59,
       "most_common_pair": [
         40,
@@ -1428,19 +1418,19 @@
         {
           "rank": 1,
           "numbers": [
+            37,
             11,
-            20,
-            1,
+            54,
             25,
-            48
+            20
           ],
           "score": 1.0,
-          "analytic_score": 0.6048,
-          "mc_survival_pct": 150.01,
-          "mc_survival_s2_pct": 287.34,
-          "structural_fit": 0.8562,
-          "co_occurrence": 0.2667,
-          "label": "Recent hot streak + high frequency",
+          "analytic_score": 0.6383,
+          "mc_survival_pct": 134.36,
+          "mc_survival_s2_pct": 264.89,
+          "structural_fit": 0.9996,
+          "co_occurrence": 0.3,
+          "label": "Recent hot streak + high frequency + trending up",
           "bonus_numbers": [
             3
           ],
@@ -1449,18 +1439,18 @@
         {
           "rank": 2,
           "numbers": [
-            11,
-            20,
-            28,
             37,
-            46
+            1,
+            57,
+            20,
+            28
           ],
           "score": 1.0,
-          "analytic_score": 0.6184,
-          "mc_survival_pct": 146.45,
-          "mc_survival_s2_pct": 280.84,
-          "structural_fit": 0.9727,
-          "co_occurrence": 0.2333,
+          "analytic_score": 0.6131,
+          "mc_survival_pct": 133.92,
+          "mc_survival_s2_pct": 264.08,
+          "structural_fit": 0.9163,
+          "co_occurrence": 0.2833,
           "label": "Recent hot streak + high frequency + trending up",
           "bonus_numbers": [
             5
@@ -1470,27 +1460,27 @@
         {
           "rank": 3,
           "numbers": [
+            11,
             1,
-            28,
-            48,
-            37,
-            15
+            57,
+            54,
+            42
           ],
           "score": 1.0,
-          "analytic_score": 0.6149,
-          "mc_survival_pct": 137.28,
-          "mc_survival_s2_pct": 265.0,
-          "structural_fit": 0.9496,
-          "co_occurrence": 0.35,
+          "analytic_score": 0.6006,
+          "mc_survival_pct": 133.97,
+          "mc_survival_s2_pct": 264.13,
+          "structural_fit": 0.8801,
+          "co_occurrence": 0.2667,
           "label": "Recent hot streak + high frequency + trending up",
           "bonus_numbers": [
-            1
+            4
           ],
           "bonus_label": "Millionaire Ball"
         }
       ],
       "heatmap": {
-        "1": 14,
+        "1": 15,
         "2": 20,
         "3": 16,
         "4": 15,
@@ -1498,55 +1488,55 @@
         "6": 18,
         "7": 21,
         "8": 16,
-        "9": 13,
-        "10": 16,
+        "9": 12,
+        "10": 17,
         "11": 15,
         "12": 13,
         "13": 22,
         "14": 17,
         "15": 18,
         "16": 20,
-        "17": 14,
-        "18": 14,
-        "19": 11,
-        "20": 18,
+        "17": 15,
+        "18": 13,
+        "19": 10,
+        "20": 16,
         "21": 14,
         "22": 15,
         "23": 18,
         "24": 10,
-        "25": 22,
+        "25": 19,
         "26": 13,
         "27": 19,
         "28": 18,
-        "29": 16,
+        "29": 17,
         "30": 15,
-        "31": 10,
+        "31": 9,
         "32": 15,
-        "33": 19,
+        "33": 18,
         "34": 10,
         "35": 21,
         "36": 14,
         "37": 21,
-        "38": 17,
-        "39": 10,
+        "38": 18,
+        "39": 9,
         "40": 21,
-        "41": 19,
-        "42": 15,
+        "41": 20,
+        "42": 16,
         "43": 14,
-        "44": 14,
+        "44": 15,
         "45": 15,
         "46": 17,
         "47": 13,
         "48": 14,
-        "49": 10,
-        "50": 12,
+        "49": 11,
+        "50": 11,
         "51": 21,
         "52": 17,
         "53": 11,
-        "54": 17,
-        "55": 9,
+        "54": 19,
+        "55": 8,
         "56": 9,
-        "57": 17,
+        "57": 19,
         "58": 17,
         "59": 0,
         "60": 0
@@ -1557,63 +1547,289 @@
           1,
           6
         ],
-        "draws_count": 286,
+        "draws_count": 290,
         "top": [
           {
             "number": 3,
-            "score": 0.82
+            "score": 0.7681
           },
           {
             "number": 5,
-            "score": 0.6951
+            "score": 0.705
           },
           {
-            "number": 1,
-            "score": 0.6227
+            "number": 4,
+            "score": 0.6196
           }
         ],
         "hottest": 3,
         "heatmap": {
-          "1": 35,
-          "2": 32,
-          "3": 42,
-          "4": 40,
+          "1": 34,
+          "2": 31,
+          "3": 43,
+          "4": 41,
           "5": 31,
           "6": 0
         }
       },
       "temporal_analysis": {
-        "target_date": "2026-12-05",
+        "target_date": "2026-12-09",
         "season": "Winter",
         "month": "December",
         "seasonal_top": [
           {
-            "number": 11,
+            "number": 1,
             "score": 1.0
           },
           {
+            "number": 11,
+            "score": 0.8857
+          },
+          {
             "number": 20,
-            "score": 0.8462
-          },
-          {
-            "number": 1,
-            "score": 0.8433
-          },
-          {
-            "number": 48,
-            "score": 0.725
-          },
-          {
-            "number": 28,
-            "score": 0.5907
+            "score": 0.7495
           },
           {
             "number": 42,
-            "score": 0.4865
+            "score": 0.7217
+          },
+          {
+            "number": 57,
+            "score": 0.6959
+          },
+          {
+            "number": 48,
+            "score": 0.6844
           }
         ]
       },
       "last_5_backtest": [
+        {
+          "date": "2026-12-08",
+          "actual_numbers": [
+            1,
+            25,
+            40,
+            44,
+            57
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                37,
+                11,
+                54,
+                20,
+                28
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                37,
+                11,
+                42,
+                29,
+                46
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                37,
+                20,
+                42,
+                1,
+                35
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency",
+              "matches": [
+                1
+              ],
+              "match_count": 1
+            }
+          ],
+          "best_match_count": 1
+        },
+        {
+          "date": "2026-12-07",
+          "actual_numbers": [
+            23,
+            35,
+            42,
+            49,
+            57
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                37,
+                11,
+                20,
+                54,
+                28
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                37,
+                20,
+                29,
+                1,
+                48
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                37,
+                11,
+                29,
+                15,
+                46
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            }
+          ],
+          "best_match_count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "actual_numbers": [
+            10,
+            17,
+            38,
+            41,
+            54
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                37,
+                11,
+                20,
+                29,
+                54
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [
+                54
+              ],
+              "match_count": 1
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                37,
+                11,
+                28,
+                15,
+                46
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                37,
+                20,
+                28,
+                1,
+                48
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            }
+          ],
+          "best_match_count": 1
+        },
+        {
+          "date": "2026-12-05",
+          "actual_numbers": [
+            29,
+            31,
+            37,
+            50,
+            54
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                11,
+                20,
+                37,
+                25,
+                46
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [
+                37
+              ],
+              "match_count": 1
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                11,
+                20,
+                28,
+                1,
+                48
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                11,
+                28,
+                15,
+                46,
+                33
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [],
+              "match_count": 0
+            }
+          ],
+          "best_match_count": 1
+        },
         {
           "date": "2026-12-04",
           "actual_numbers": [
@@ -1630,6 +1846,22 @@
                 11,
                 28,
                 37,
+                20,
+                51
+              ],
+              "score": 1.0,
+              "label": "Recent hot streak + high frequency + trending up",
+              "matches": [
+                20
+              ],
+              "match_count": 1
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                11,
+                37,
+                15,
                 48,
                 6
               ],
@@ -1639,259 +1871,13 @@
               "match_count": 0
             },
             {
-              "rank": 2,
+              "rank": 3,
               "numbers": [
                 11,
                 28,
-                20,
                 15,
+                33,
                 42
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                20
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                11,
-                48,
-                20,
-                29,
-                8
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                20
-              ],
-              "match_count": 1
-            }
-          ],
-          "best_match_count": 1
-        },
-        {
-          "date": "2026-12-03",
-          "actual_numbers": [
-            6,
-            11,
-            20,
-            21,
-            28
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                48,
-                11,
-                37,
-                15,
-                42
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [
-                11
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                48,
-                37,
-                8,
-                29,
-                13
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                48,
-                42,
-                1,
-                29,
-                33
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [],
-              "match_count": 0
-            }
-          ],
-          "best_match_count": 1
-        },
-        {
-          "date": "2026-12-02",
-          "actual_numbers": [
-            8,
-            11,
-            29,
-            42,
-            56
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                48,
-                37,
-                15,
-                47,
-                1
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                48,
-                37,
-                13,
-                35,
-                28
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                48,
-                15,
-                13,
-                33,
-                25
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [],
-              "match_count": 0
-            }
-          ],
-          "best_match_count": 0
-        },
-        {
-          "date": "2026-12-01",
-          "actual_numbers": [
-            1,
-            15,
-            37,
-            47,
-            48
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                13,
-                33,
-                48,
-                28,
-                3
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [
-                48
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                13,
-                48,
-                25,
-                35,
-                22
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [
-                48
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                33,
-                28,
-                25,
-                35,
-                58
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [],
-              "match_count": 0
-            }
-          ],
-          "best_match_count": 1
-        },
-        {
-          "date": "2026-11-30",
-          "actual_numbers": [
-            8,
-            16,
-            46,
-            47,
-            54
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                51,
-                27,
-                37,
-                40,
-                16
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency",
-              "matches": [
-                16
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                27,
-                37,
-                52,
-                41,
-                10
-              ],
-              "score": 1.0,
-              "label": "Recent hot streak + high frequency + trending up",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                51,
-                37,
-                28,
-                14,
-                11
               ],
               "score": 1.0,
               "label": "Recent hot streak + high frequency + trending up",
@@ -1904,22 +1890,22 @@
       ],
       "methodology": {
         "factor_weights": {
-          "freq": 0.0782,
-          "recency": 0.0383,
-          "gap": 0.1312,
-          "pair": 0.2349,
+          "freq": 0.0,
+          "recency": 0.1244,
+          "gap": 0.1454,
+          "pair": 0.2473,
           "momentum": 0.0,
-          "temporal": 0.3356,
-          "position": 0.1752,
-          "markov": 0.0066
+          "temporal": 0.2469,
+          "position": 0.2359,
+          "markov": 0.0
         },
         "weight_optimization": {
           "weights_source": "optimized",
           "eval_draws": 80,
           "trials": 710,
-          "default_score": 2.6933,
-          "optimized_score": 2.7485,
-          "improvement": 0.0552
+          "default_score": 2.684,
+          "optimized_score": 2.7456,
+          "improvement": 0.0617
         },
         "per_number_weight": 0.55,
         "structure_weight": 0.25,
@@ -1938,16 +1924,16 @@
     },
     "powerball": {
       "game": "Powerball",
-      "draws_count": 2033,
+      "draws_count": 2035,
       "date_range": {
         "first": "2010-02-03",
-        "last": "2026-12-02"
+        "last": "2026-12-07"
       },
       "hottest_number": 63,
-      "coldest_number": 34,
+      "coldest_number": 69,
       "most_common_pair": [
-        52,
-        64
+        18,
+        56
       ],
       "top_picks": [
         {
@@ -1957,14 +1943,14 @@
             10,
             20,
             52,
-            30
+            59
           ],
           "score": 1.0,
-          "analytic_score": 0.5828,
-          "mc_survival_pct": 253.68,
-          "mc_survival_s2_pct": 397.84,
-          "structural_fit": 0.6634,
-          "co_occurrence": 0.16,
+          "analytic_score": 0.5761,
+          "mc_survival_pct": 245.53,
+          "mc_survival_s2_pct": 385.42,
+          "structural_fit": 0.7098,
+          "co_occurrence": 0.2,
           "label": "Overdue numbers",
           "bonus_numbers": [
             23
@@ -1976,16 +1962,16 @@
           "numbers": [
             63,
             10,
-            59,
-            6,
-            14
+            30,
+            14,
+            65
           ],
           "score": 1.0,
-          "analytic_score": 0.6232,
-          "mc_survival_pct": 238.73,
-          "mc_survival_s2_pct": 376.57,
-          "structural_fit": 0.873,
-          "co_occurrence": 0.22,
+          "analytic_score": 0.5745,
+          "mc_survival_pct": 230.09,
+          "mc_survival_s2_pct": 362.85,
+          "structural_fit": 0.8641,
+          "co_occurrence": 0.12,
           "label": "Overdue numbers",
           "bonus_numbers": [
             14
@@ -1996,17 +1982,17 @@
           "rank": 3,
           "numbers": [
             63,
-            20,
-            6,
-            65,
-            12
+            52,
+            30,
+            11,
+            21
           ],
           "score": 1.0,
-          "analytic_score": 0.5905,
-          "mc_survival_pct": 221.51,
-          "mc_survival_s2_pct": 351.39,
-          "structural_fit": 0.8869,
-          "co_occurrence": 0.18,
+          "analytic_score": 0.5633,
+          "mc_survival_pct": 218.39,
+          "mc_survival_s2_pct": 346.35,
+          "structural_fit": 0.875,
+          "co_occurrence": 0.14,
           "label": "Overdue numbers",
           "bonus_numbers": [
             20
@@ -2017,48 +2003,48 @@
       "heatmap": {
         "1": 8,
         "2": 12,
-        "3": 18,
+        "3": 20,
         "4": 17,
         "5": 16,
-        "6": 14,
+        "6": 15,
         "7": 12,
-        "8": 13,
+        "8": 14,
         "9": 11,
         "10": 10,
         "11": 11,
         "12": 8,
-        "13": 14,
-        "14": 16,
+        "13": 12,
+        "14": 15,
         "15": 9,
-        "16": 16,
+        "16": 15,
         "17": 15,
-        "18": 20,
-        "19": 13,
-        "20": 9,
+        "18": 19,
+        "19": 14,
+        "20": 8,
         "21": 16,
         "22": 7,
         "23": 9,
         "24": 12,
         "25": 11,
         "26": 11,
-        "27": 13,
+        "27": 12,
         "28": 19,
         "29": 14,
         "30": 14,
         "31": 13,
-        "32": 14,
+        "32": 13,
         "33": 10,
         "34": 10,
         "35": 9,
-        "36": 16,
+        "36": 17,
         "37": 12,
-        "38": 12,
+        "38": 13,
         "39": 9,
         "40": 13,
         "41": 11,
         "42": 16,
         "43": 13,
-        "44": 16,
+        "44": 17,
         "45": 9,
         "46": 8,
         "47": 14,
@@ -2066,7 +2052,7 @@
         "49": 13,
         "50": 14,
         "51": 18,
-        "52": 16,
+        "52": 15,
         "53": 13,
         "54": 11,
         "55": 13,
@@ -2074,16 +2060,16 @@
         "57": 18,
         "58": 20,
         "59": 16,
-        "60": 15,
+        "60": 16,
         "61": 10,
         "62": 9,
         "63": 13,
-        "64": 19,
+        "64": 18,
         "65": 15,
         "66": 11,
         "67": 9,
         "68": 12,
-        "69": 10
+        "69": 11
       },
       "bonus": {
         "label": "Powerball",
@@ -2091,19 +2077,19 @@
           1,
           26
         ],
-        "draws_count": 2033,
+        "draws_count": 2035,
         "top": [
           {
             "number": 23,
-            "score": 0.6765
+            "score": 0.6734
           },
           {
             "number": 14,
-            "score": 0.6217
+            "score": 0.5884
           },
           {
             "number": 20,
-            "score": 0.5419
+            "score": 0.5383
           }
         ],
         "hottest": 23,
@@ -2114,19 +2100,19 @@
           "4": 5,
           "5": 7,
           "6": 6,
-          "7": 6,
+          "7": 7,
           "8": 1,
           "9": 4,
-          "10": 7,
+          "10": 6,
           "11": 5,
-          "12": 10,
+          "12": 9,
           "13": 7,
           "14": 11,
           "15": 8,
           "16": 3,
           "17": 6,
           "18": 5,
-          "19": 6,
+          "19": 7,
           "20": 10,
           "21": 6,
           "22": 6,
@@ -2137,7 +2123,7 @@
         }
       },
       "temporal_analysis": {
-        "target_date": "2026-12-05",
+        "target_date": "2026-12-09",
         "season": "Winter",
         "month": "December",
         "seasonal_top": [
@@ -2147,27 +2133,139 @@
           },
           {
             "number": 28,
-            "score": 0.9596
+            "score": 0.9174
           },
           {
             "number": 33,
-            "score": 0.8876
+            "score": 0.8486
+          },
+          {
+            "number": 19,
+            "score": 0.8387
           },
           {
             "number": 11,
-            "score": 0.8702
+            "score": 0.8321
           },
           {
             "number": 51,
-            "score": 0.8575
-          },
-          {
-            "number": 37,
-            "score": 0.8331
+            "score": 0.8198
           }
         ]
       },
       "last_5_backtest": [
+        {
+          "date": "2026-12-07",
+          "actual_numbers": [
+            3,
+            6,
+            19,
+            60,
+            69
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                63,
+                10,
+                20,
+                59,
+                6
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [
+                6
+              ],
+              "match_count": 1
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                63,
+                10,
+                52,
+                30,
+                65
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                63,
+                20,
+                52,
+                14,
+                11
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [],
+              "match_count": 0
+            }
+          ],
+          "best_match_count": 1
+        },
+        {
+          "date": "2026-12-05",
+          "actual_numbers": [
+            3,
+            8,
+            36,
+            38,
+            44
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                63,
+                10,
+                20,
+                59,
+                6
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                63,
+                10,
+                52,
+                30,
+                65
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                63,
+                20,
+                52,
+                14,
+                11
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [],
+              "match_count": 0
+            }
+          ],
+          "best_match_count": 0
+        },
         {
           "date": "2026-12-02",
           "actual_numbers": [
@@ -2182,8 +2280,8 @@
               "rank": 1,
               "numbers": [
                 63,
-                10,
                 39,
+                10,
                 20,
                 52
               ],
@@ -2198,35 +2296,34 @@
               "rank": 2,
               "numbers": [
                 63,
-                10,
-                30,
+                39,
                 59,
+                30,
                 6
               ],
               "score": 1.0,
               "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
+              "matches": [
+                39
+              ],
+              "match_count": 1
             },
             {
               "rank": 3,
               "numbers": [
                 63,
-                39,
-                30,
+                10,
+                59,
                 14,
-                28
+                65
               ],
               "score": 1.0,
               "label": "Overdue numbers",
-              "matches": [
-                28,
-                39
-              ],
-              "match_count": 2
+              "matches": [],
+              "match_count": 0
             }
           ],
-          "best_match_count": 2
+          "best_match_count": 1
         },
         {
           "date": "2026-11-30",
@@ -2242,10 +2339,10 @@
               "rank": 1,
               "numbers": [
                 63,
-                10,
                 39,
+                10,
                 20,
-                30
+                52
               ],
               "score": 1.0,
               "label": "Overdue numbers",
@@ -2256,10 +2353,10 @@
               "rank": 2,
               "numbers": [
                 63,
-                10,
-                52,
-                6,
-                59
+                39,
+                30,
+                59,
+                6
               ],
               "score": 1.0,
               "label": "Overdue numbers",
@@ -2270,10 +2367,10 @@
               "rank": 3,
               "numbers": [
                 63,
-                39,
-                52,
+                10,
+                30,
                 14,
-                28
+                65
               ],
               "score": 1.0,
               "label": "Overdue numbers",
@@ -2297,8 +2394,8 @@
               "rank": 1,
               "numbers": [
                 63,
-                10,
                 39,
+                10,
                 67,
                 20
               ],
@@ -2313,171 +2410,56 @@
               "rank": 2,
               "numbers": [
                 63,
-                10,
+                39,
                 25,
-                30,
-                52
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [
-                25
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                63,
-                39,
-                30,
-                6,
-                59
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            }
-          ],
-          "best_match_count": 1
-        },
-        {
-          "date": "2026-11-25",
-          "actual_numbers": [
-            23,
-            43,
-            57,
-            58,
-            68
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                63,
-                10,
-                39,
-                67,
-                20
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                63,
-                10,
-                25,
-                30,
-                52
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                63,
-                39,
-                30,
-                6,
-                59
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            }
-          ],
-          "best_match_count": 0
-        },
-        {
-          "date": "2026-11-23",
-          "actual_numbers": [
-            7,
-            9,
-            27,
-            40,
-            58
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                63,
-                27,
-                10,
-                39,
-                67
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [
-                27
-              ],
-              "match_count": 1
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                63,
-                27,
-                20,
-                58,
-                25
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [
-                27,
-                58
-              ],
-              "match_count": 2
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                63,
-                27,
-                30,
                 52,
                 6
               ],
               "score": 1.0,
               "label": "Overdue numbers",
               "matches": [
-                27
+                25
+              ],
+              "match_count": 1
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                63,
+                10,
+                25,
+                30,
+                59
+              ],
+              "score": 1.0,
+              "label": "Overdue numbers",
+              "matches": [
+                25
               ],
               "match_count": 1
             }
           ],
-          "best_match_count": 2
+          "best_match_count": 1
         }
       ],
       "methodology": {
         "factor_weights": {
           "freq": 0.0,
-          "recency": 0.0,
-          "gap": 0.8565,
-          "pair": 0.0587,
+          "recency": 0.0004,
+          "gap": 0.7906,
+          "pair": 0.0,
           "momentum": 0.0,
-          "temporal": 0.0304,
-          "position": 0.0029,
-          "markov": 0.0515
+          "temporal": 0.0273,
+          "position": 0.012,
+          "markov": 0.1698
         },
         "weight_optimization": {
           "weights_source": "optimized",
           "eval_draws": 80,
           "trials": 710,
-          "default_score": 2.4707,
-          "optimized_score": 2.7007,
-          "improvement": 0.2301
+          "default_score": 2.4761,
+          "optimized_score": 2.7049,
+          "improvement": 0.2288
         },
         "per_number_weight": 0.55,
         "structure_weight": 0.25,
@@ -2496,10 +2478,10 @@
     },
     "megamillions": {
       "game": "Mega Millions",
-      "draws_count": 3083,
+      "draws_count": 3084,
       "date_range": {
         "first": "1996-09-06",
-        "last": "2026-12-04"
+        "last": "2026-12-08"
       },
       "hottest_number": 69,
       "coldest_number": 52,
@@ -2518,12 +2500,12 @@
             1
           ],
           "score": 1.0,
-          "analytic_score": 0.5028,
-          "mc_survival_pct": 214.35,
-          "mc_survival_s2_pct": 398.45,
-          "structural_fit": 0.7577,
+          "analytic_score": 0.5052,
+          "mc_survival_pct": 222.48,
+          "mc_survival_s2_pct": 403.53,
+          "structural_fit": 0.7583,
           "co_occurrence": 0.06,
-          "label": "Balanced score",
+          "label": "Overdue numbers",
           "bonus_numbers": [
             16
           ],
@@ -2539,10 +2521,10 @@
             50
           ],
           "score": 1.0,
-          "analytic_score": 0.4921,
-          "mc_survival_pct": 200.13,
-          "mc_survival_s2_pct": 373.91,
-          "structural_fit": 0.751,
+          "analytic_score": 0.4923,
+          "mc_survival_pct": 206.24,
+          "mc_survival_s2_pct": 376.47,
+          "structural_fit": 0.7518,
           "co_occurrence": 0.12,
           "label": "Balanced score",
           "bonus_numbers": [
@@ -2557,14 +2539,14 @@
             39,
             59,
             43,
-            6
+            36
           ],
           "score": 1.0,
-          "analytic_score": 0.4638,
-          "mc_survival_pct": 195.82,
-          "mc_survival_s2_pct": 365.89,
-          "structural_fit": 0.5986,
-          "co_occurrence": 0.2,
+          "analytic_score": 0.4345,
+          "mc_survival_pct": 203.82,
+          "mc_survival_s2_pct": 371.51,
+          "structural_fit": 0.5016,
+          "co_occurrence": 0.16,
           "label": "Balanced score",
           "bonus_numbers": [
             24
@@ -2599,13 +2581,13 @@
         "24": 15,
         "25": 11,
         "26": 13,
-        "27": 17,
-        "28": 9,
-        "29": 8,
+        "27": 16,
+        "28": 8,
+        "29": 9,
         "30": 17,
-        "31": 16,
+        "31": 15,
         "32": 10,
-        "33": 17,
+        "33": 16,
         "34": 16,
         "35": 10,
         "36": 12,
@@ -2614,10 +2596,10 @@
         "39": 11,
         "40": 19,
         "41": 12,
-        "42": 19,
+        "42": 20,
         "43": 16,
         "44": 10,
-        "45": 9,
+        "45": 10,
         "46": 8,
         "47": 11,
         "48": 17,
@@ -2629,7 +2611,7 @@
         "54": 8,
         "55": 13,
         "56": 16,
-        "57": 14,
+        "57": 15,
         "58": 16,
         "59": 14,
         "60": 11,
@@ -2650,19 +2632,19 @@
           1,
           25
         ],
-        "draws_count": 3083,
+        "draws_count": 3084,
         "top": [
           {
             "number": 16,
-            "score": 0.7036
+            "score": 0.7111
           },
           {
             "number": 12,
-            "score": 0.6811
+            "score": 0.688
           },
           {
             "number": 24,
-            "score": 0.5855
+            "score": 0.5737
           }
         ],
         "hottest": 16,
@@ -2681,7 +2663,7 @@
           "12": 13,
           "13": 4,
           "14": 6,
-          "15": 2,
+          "15": 3,
           "16": 12,
           "17": 9,
           "18": 6,
@@ -2690,12 +2672,12 @@
           "21": 7,
           "22": 7,
           "23": 8,
-          "24": 12,
+          "24": 11,
           "25": 1
         }
       },
       "temporal_analysis": {
-        "target_date": "2026-12-05",
+        "target_date": "2026-12-09",
         "season": "Winter",
         "month": "December",
         "seasonal_top": [
@@ -2705,27 +2687,82 @@
           },
           {
             "number": 58,
-            "score": 0.9331
+            "score": 0.927
           },
           {
             "number": 49,
-            "score": 0.7718
+            "score": 0.7502
           },
           {
             "number": 69,
-            "score": 0.754
+            "score": 0.7305
           },
           {
             "number": 30,
-            "score": 0.7525
+            "score": 0.7291
           },
           {
             "number": 44,
-            "score": 0.7383
+            "score": 0.7133
           }
         ]
       },
       "last_5_backtest": [
+        {
+          "date": "2026-12-08",
+          "actual_numbers": [
+            29,
+            32,
+            42,
+            45,
+            57
+          ],
+          "predicted_top_3": [
+            {
+              "rank": 1,
+              "numbers": [
+                69,
+                39,
+                20,
+                60,
+                1
+              ],
+              "score": 1.0,
+              "label": "Balanced score",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 2,
+              "numbers": [
+                69,
+                20,
+                59,
+                47,
+                50
+              ],
+              "score": 1.0,
+              "label": "Balanced score",
+              "matches": [],
+              "match_count": 0
+            },
+            {
+              "rank": 3,
+              "numbers": [
+                69,
+                39,
+                59,
+                43,
+                36
+              ],
+              "score": 1.0,
+              "label": "Balanced score",
+              "matches": [],
+              "match_count": 0
+            }
+          ],
+          "best_match_count": 0
+        },
         {
           "date": "2026-12-04",
           "actual_numbers": [
@@ -2756,7 +2793,7 @@
               "rank": 2,
               "numbers": [
                 69,
-                20,
+                39,
                 59,
                 1,
                 47
@@ -2770,17 +2807,15 @@
               "rank": 3,
               "numbers": [
                 69,
-                39,
+                20,
                 59,
                 43,
-                17
+                50
               ],
               "score": 1.0,
               "label": "Balanced score",
-              "matches": [
-                17
-              ],
-              "match_count": 1
+              "matches": [],
+              "match_count": 0
             }
           ],
           "best_match_count": 1
@@ -2817,8 +2852,8 @@
                 69,
                 52,
                 60,
-                29,
-                1
+                1,
+                29
               ],
               "score": 1.0,
               "label": "Balanced score",
@@ -2956,83 +2991,26 @@
             }
           ],
           "best_match_count": 0
-        },
-        {
-          "date": "2026-11-20",
-          "actual_numbers": [
-            32,
-            35,
-            48,
-            58,
-            61
-          ],
-          "predicted_top_3": [
-            {
-              "rank": 1,
-              "numbers": [
-                69,
-                52,
-                39,
-                20,
-                23
-              ],
-              "score": 1.0,
-              "label": "Overdue numbers",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 2,
-              "numbers": [
-                69,
-                52,
-                59,
-                47,
-                8
-              ],
-              "score": 1.0,
-              "label": "Balanced score",
-              "matches": [],
-              "match_count": 0
-            },
-            {
-              "rank": 3,
-              "numbers": [
-                69,
-                39,
-                59,
-                61,
-                1
-              ],
-              "score": 1.0,
-              "label": "Balanced score",
-              "matches": [
-                61
-              ],
-              "match_count": 1
-            }
-          ],
-          "best_match_count": 1
         }
       ],
       "methodology": {
         "factor_weights": {
           "freq": 0.0,
-          "recency": 0.0,
-          "gap": 0.714,
+          "recency": 0.0219,
+          "gap": 0.7605,
           "pair": 0.0,
-          "momentum": 0.1156,
-          "temporal": 0.085,
-          "position": 0.0597,
-          "markov": 0.0257
+          "momentum": 0.1074,
+          "temporal": 0.0843,
+          "position": 0.0,
+          "markov": 0.0259
         },
         "weight_optimization": {
           "weights_source": "optimized",
           "eval_draws": 80,
           "trials": 710,
-          "default_score": 2.5248,
-          "optimized_score": 2.6977,
-          "improvement": 0.1729
+          "default_score": 2.5163,
+          "optimized_score": 2.7134,
+          "improvement": 0.1971
         },
         "per_number_weight": 0.55,
         "structure_weight": 0.25,
